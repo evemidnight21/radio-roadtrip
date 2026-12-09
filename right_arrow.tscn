@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://o0352tv0ghv2"]
+
+[ext_resource type="PackedScene" uid="uid://cc1g8v2s6kyjv" path="res://parent_arrow.tscn" id="1_2w7e2"]
+[ext_resource type="Texture2D" uid="uid://cjqdfrsld23es" path="res://arrowRightF.png" id="2_hik5l"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_k0b4i"]
+radius = 65.0
+
+[node name="ParrentArrow" unique_id=796233499 instance=ExtResource("1_2w7e2")]
+
+[node name="ArrowDownF" parent="." index="0" unique_id=2106587198]
+texture = ExtResource("2_hik5l")
+
+[node name="Right" type="Area2D" parent="." index="1" unique_id=156056612]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Right" index="0" unique_id=1574477765]
+shape = SubResource("CircleShape2D_k0b4i")

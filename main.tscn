@@ -1,14 +1,33 @@
-[gd_scene format=3 uid="uid://cti3bw8is5x5c"]
+[gd_scene format=3 uid="uid://vmcpjql7y8v8"]
 
-[ext_resource type="AudioStream" uid="uid://b7kbrlpwjk7fg" path="res://16-Bit Beat Em All _Clement Panchout.wav" id="1_0xm2m"]
-[ext_resource type="Script" uid="uid://c0hfk6ts0pdgq" path="res://main.gd" id="1_h2yge"]
-[ext_resource type="Script" uid="uid://67w3g2x5hgok" path="res://conductor.gd" id="2_h2yge"]
+[ext_resource type="Script" uid="uid://b3njo814pjgt7" path="res://main.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://bx4k5xb8cue1" path="res://left_arrow.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://dtfehhqy1ohty" path="res://down_arrow.tscn" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://cpe7vp00aateq" path="res://up_arrow.tscn" id="4_lquwl"]
+[ext_resource type="PackedScene" uid="uid://o0352tv0ghv2" path="res://right_arrow.tscn" id="5_7mycd"]
 
-[node name="Node2D" type="Node2D" unique_id=1748611388]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eo45e"]
+size = Vector2(1114, 102.5)
+
+[node name="Main" type="Node2D" unique_id=1945114263]
 script = ExtResource("1_h2yge")
 
-[node name="Conductor" type="AudioStreamPlayer" parent="." unique_id=1877039785]
-stream = ExtResource("1_0xm2m")
-autoplay = true
-script = ExtResource("2_h2yge")
-bpm = 120
+[node name="Detector" type="Node2D" parent="." unique_id=260693324]
+
+[node name="Area2D" type="Area2D" parent="Detector" unique_id=1201671583]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Detector/Area2D" unique_id=1118604515]
+position = Vector2(552, 671.25)
+shape = SubResource("RectangleShape2D_eo45e")
+
+[node name="Left" parent="." unique_id=796233499 instance=ExtResource("2_0xm2m")]
+position = Vector2(113, 467)
+
+[node name="Down" parent="." unique_id=1746558448 instance=ExtResource("3_h2yge")]
+position = Vector2(353, 456)
+
+[node name="Up" parent="." unique_id=161028772 instance=ExtResource("4_lquwl")]
+position = Vector2(627, 466)
+
+[node name="Right" parent="." unique_id=1567053832 instance=ExtResource("5_7mycd")]
+position = Vector2(901, 472)
