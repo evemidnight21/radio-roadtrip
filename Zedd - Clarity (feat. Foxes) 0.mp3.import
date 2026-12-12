@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bpae8kw2jebyl"
+path="res://.godot/imported/Zedd - Clarity (feat. Foxes) 0.mp3-ec6e3e5ebecf9083b4f01e31698a86e5.mp3str"
+
+[deps]
+
+source_file="res://Zedd - Clarity (feat. Foxes) 0.mp3"
+dest_files=["res://.godot/imported/Zedd - Clarity (feat. Foxes) 0.mp3-ec6e3e5ebecf9083b4f01e31698a86e5.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
