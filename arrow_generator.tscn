@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://s4npnbawq2i3"]
+
+[ext_resource type="Script" uid="uid://befoeny7v8lgo" path="res://arrow_generator.gd" id="1_02s8a"]
+[ext_resource type="PackedScene" uid="uid://bx4k5xb8cue1" path="res://left_arrow.tscn" id="2_aamxn"]
+
+[node name="ArrowGenerator" type="Node2D" unique_id=817611042]
+script = ExtResource("1_02s8a")
+scene_to_instance = ExtResource("2_aamxn")

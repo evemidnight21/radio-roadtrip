@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://vmcpjql7y8v8"]
 
 [ext_resource type="Script" uid="uid://b3njo814pjgt7" path="res://main.gd" id="1_h2yge"]
-[ext_resource type="PackedScene" uid="uid://bx4k5xb8cue1" path="res://left_arrow.tscn" id="2_0xm2m"]
-[ext_resource type="PackedScene" uid="uid://dtfehhqy1ohty" path="res://down_arrow.tscn" id="3_h2yge"]
-[ext_resource type="PackedScene" uid="uid://cpe7vp00aateq" path="res://up_arrow.tscn" id="4_lquwl"]
-[ext_resource type="PackedScene" uid="uid://o0352tv0ghv2" path="res://right_arrow.tscn" id="5_7mycd"]
+[ext_resource type="PackedScene" uid="uid://s4npnbawq2i3" path="res://arrow_generator.tscn" id="2_7mycd"]
+[ext_resource type="PackedScene" uid="uid://0vvfx32t81u2" path="res://arrow_generator_down.tscn" id="4_5vw27"]
+[ext_resource type="PackedScene" uid="uid://cf07yjokukdrd" path="res://arrow_generator_up.tscn" id="5_kek77"]
+[ext_resource type="PackedScene" uid="uid://dy2cqhfgi10cv" path="res://arrow_generator_right.tscn" id="6_4c57u"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_eo45e"]
 size = Vector2(1114, 102.5)
@@ -20,14 +20,14 @@ script = ExtResource("1_h2yge")
 position = Vector2(552, 671.25)
 shape = SubResource("RectangleShape2D_eo45e")
 
-[node name="Left" parent="." unique_id=796233499 instance=ExtResource("2_0xm2m")]
-position = Vector2(113, 467)
+[node name="ArrowGenerator" parent="." unique_id=817611042 instance=ExtResource("2_7mycd")]
+position = Vector2(150, 0)
 
-[node name="Down" parent="." unique_id=1746558448 instance=ExtResource("3_h2yge")]
-position = Vector2(353, 456)
+[node name="ArrowGeneratorDown" parent="." unique_id=911151334 instance=ExtResource("4_5vw27")]
+position = Vector2(300, 0)
 
-[node name="Up" parent="." unique_id=161028772 instance=ExtResource("4_lquwl")]
-position = Vector2(627, 466)
+[node name="ArrowGeneratorUp" parent="." unique_id=2127822893 instance=ExtResource("5_kek77")]
+position = Vector2(450, 0)
 
-[node name="Right" parent="." unique_id=1567053832 instance=ExtResource("5_7mycd")]
-position = Vector2(901, 472)
+[node name="ArrowGeneratorRight" parent="." unique_id=1868379757 instance=ExtResource("6_4c57u")]
+position = Vector2(600, 0)

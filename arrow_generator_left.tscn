@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bu8muyoyxjflj"]
+
+[ext_resource type="PackedScene" uid="uid://s4npnbawq2i3" path="res://arrow_generator.tscn" id="1_p0e6u"]
+
+[node name="ArrowGeneratorLeft" unique_id=817611042 instance=ExtResource("1_p0e6u")]

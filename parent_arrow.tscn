@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://cc1g8v2s6kyjv"]
 
+[ext_resource type="Script" uid="uid://mmmh5yalirfc" path="res://parent_arrow.gd" id="1_4eolo"]
 [ext_resource type="Texture2D" uid="uid://crurv1av8o4hn" path="res://arrowDownF.png" id="1_l5ahi"]
 
 [node name="ParrentArrow" type="Node2D" unique_id=796233499]
+script = ExtResource("1_4eolo")
 
 [node name="ArrowDownF" type="Sprite2D" parent="." unique_id=2106587198]
 scale = Vector2(0.1, 0.1)

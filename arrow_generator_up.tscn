@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cf07yjokukdrd"]
+
+[ext_resource type="PackedScene" uid="uid://s4npnbawq2i3" path="res://arrow_generator.tscn" id="1_lhqht"]
+[ext_resource type="PackedScene" uid="uid://cpe7vp00aateq" path="res://up_arrow.tscn" id="2_0cqnu"]
+
+[node name="ArrowGeneratorUp" unique_id=817611042 instance=ExtResource("1_lhqht")]
+scene_to_instance = ExtResource("2_0cqnu")

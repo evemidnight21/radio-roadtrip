@@ -7,6 +7,8 @@ var right: bool = false
 
 @onready var main: Node2D = $"."
 @onready var area_2d: Area2D = $Detector/Area2D
+@onready var arrow_generator_up: Node2D = $ArrowGeneratorUp
+@onready var arrow_generator_down: Node2D = $ArrowGeneratorDown
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_left"):
@@ -28,6 +30,11 @@ func _input(event: InputEvent) -> void:
 		right = true
 	else:
 		right = false
+		
+	if event.is_action_pressed("ui_test_up"):
+		arrow_generator_up.make_arrow()
+	if event.is_action_pressed("ui_test_down"):
+		arrow_generator_down.make_arrow()
 		
 func _process(_delta: float) -> void:
 	for x in area_2d.get_overlapping_areas():
